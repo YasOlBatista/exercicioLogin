@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho com Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+  <section id="login-section" class="card">
+    <h2>Login</h2>
+    <input id="username" type="text" placeholder="Usuário">
+    <input id="password" type="password" placeholder="Senha">
+    <button id="login-btn">Acessar</button>
+  </section>
+
+  <section id="app-section" class="card hidden">
+    
+    <h2 id="user-bemVindo"></h2>
+
+    <header>
+      <button id="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Sair</button>
+    </header>
+
+    <div class="inputs">
+      <input id="product-name" type="text" placeholder="Nome do produto">
+      <input id="product-preco" type="number" placeholder="Preço">
+      <button id="add-product"><i class="fa-solid fa-cart-arrow-down"></i> Adicionar</button>
+    </div>
+    <p></p>
+    <ul id="product-list"></ul>
+
+  </section>
+
+</body>
+<script src="script.js"></script>
+</html>
